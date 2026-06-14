@@ -1,0 +1,37 @@
+<script>
+    var a;
+    var b;
+
+    function createRandNum()
+    {
+        var randNum = parseInt(Math.random() * 10) + 1;
+        alert("Random Num: " + randNum);
+        return randNum;
+    }
+
+    function getRandomNum1()
+    {
+        a = createRandNum();
+    }
+
+    function getRandomNum2()
+    {
+        b = createRandNum();
+    }
+
+    function showSum()
+    {
+        alert("The sum is: " + (a + b));
+    }
+</script>
+
+Press to create Random number1:
+<input type="button" value="Random Number 1" onclick="getRandomNum1();">
+<br><br>
+
+Press to create Random number2:
+<input type="button" value="Random Number 2" onclick="getRandomNum2();">
+<br><br>
+
+Press to calculate the sum:
+<input type="button" value="Show Sum" onclick="showSum();">
