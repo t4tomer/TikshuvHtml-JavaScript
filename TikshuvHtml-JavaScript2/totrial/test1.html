@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sum of Two Numbers</title>
+
+    <script>
+        function calcSum()
+        {
+            var num1 = Number(document.getElementById("num1").value);
+            var num2 = Number(document.getElementById("num2").value);
+            var sum = num1 + num2;
+            alert("The sum is: " + sum);
+
+        }
+
+        function createRandNum()
+        {
+            var randNum1 = parseInt(Math.random()*10)+1;
+            alert("Random Num: " + randNum1);
+        }
+    </script>
+</head>
+
+<body>
+
+    First Number:
+    <input type="text" id="num1">
+    <br><br>
+
+    Second Number:
+    <input type="text" id="num2">
+    <br><br>
+
+    <input type="button" value="Calculate Sum" onclick="calcSum();">
+
+    <input type="button" value="Create Random Number" onclick="createRandNum();">
+
+    <p id="result"></p>
+
+</body>
+</html>

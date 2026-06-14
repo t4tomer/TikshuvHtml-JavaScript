@@ -1,11 +1,17 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <!-- basic code to show how to create random number button  -->
-    <title> Create random number </title>
+    <title>Sum of Two Numbers</title>
 
     <script>
+        function calcSum()
+        {
+            var num1 = Number(document.getElementById("num1").value);
+            var num2 = Number(document.getElementById("num2").value);
+            var sum = num1 + num2;
+            alert("The sum is: " + sum);
 
+        }
 
         function createRandNum()
         {
@@ -17,12 +23,17 @@
 
 <body>
 
-    Press to create Random number:
+    First Number:
+    <input type="text" id="num1">
+    <br><br>
 
+    Second Number:
+    <input type="text" id="num2">
+    <br><br>
 
-  
+    <input type="button" value="Calculate Sum" onclick="calcSum();">
 
-    <input type="button" value=" Random Number" onclick="createRandNum();">
+    <input type="button" value="Create Random Number" onclick="createRandNum();">
 
     <p id="result"></p>
 

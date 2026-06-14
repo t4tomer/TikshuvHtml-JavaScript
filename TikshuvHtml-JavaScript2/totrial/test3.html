@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Multiplication Board</title>
+
+    <script>
+        function multiplyBoard()
+        {
+            var rows = Number(document.getElementById("rows").value);
+            var cols = Number(document.getElementById("cols").value);
+
+            var str = "<table border='1' cellspacing='0' cellpadding='5' align='center'>";
+
+            for (var i = 1; i <= rows; i++)
+            {
+                str += "<tr>";
+
+                for (var j = 1; j <= cols; j++)
+                {
+                    str += "<td>" + (i * j) + "</td>";
+                }
+
+                str += "</tr>";
+            }
+
+            str += "</table>";
+
+            document.getElementById("show").innerHTML = str;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>לוח הכפל</h1>
+
+    <div style="text-align:center;">
+
+        מספר שורות:
+        <input type="text" id="rows" value="5" />
+        <br /><br />
+
+        מספר עמודות:
+        <input type="text" id="cols" value="5" />
+        <br /><br />
+
+        <input type="button"
+               value="חשב"
+               onclick="multiplyBoard();" />
+        <br /><br />
+
+        <div id="show"></div>
+        <button onclick="window.open('pics/The_Mandalorian_and_Grogu_poster.jpg', '_blank')">
+            Show Picture
+        </button>
+
+
+
+
+
+    </div>
+
+</body>
+</html>

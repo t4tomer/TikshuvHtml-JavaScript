@@ -1,0 +1,30 @@
+<script>
+    var a;
+    var b;
+    function createRandNum()
+    {
+        var randNum = parseInt(Math.random() * 10) + 1;
+        alert("Random Num: " + randNum);
+        return randNum;
+    }
+    function getRandomNum1()
+    {
+        a = createRandNum();
+    }
+
+    function cheackIf()
+    {
+        if (a<5)
+            alert( a+"<5");
+        else
+            alert( 5+"<="+a);
+    }
+</script>
+
+Press to create Random number:
+<input type="button" value="Random Number 1" onclick="getRandomNum1();">
+<br><br>
+
+Press to calculate the sum:
+<input type="button" value="cheack if" onclick="cheackIf();">
+
